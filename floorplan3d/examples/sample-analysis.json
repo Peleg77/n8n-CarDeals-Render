@@ -1,0 +1,462 @@
+{
+ "is_floor_plan": true,
+ "title": "דירת 3 חדרי שינה, קומה שנייה",
+ "summary": "כ-120 מ״ר, שלושה חדרי שינה ושלושה חדרי רחצה. נבנה אוטומטית מתוך שרטוט דו-ממדי של מתווך.",
+ "pixels_per_meter": 58,
+ "north_degrees": 25,
+ "rooms": [
+  {
+   "name": "חדר שינה 1",
+   "size_label": "5.16 × 3.48 מ׳",
+   "x0": 120,
+   "y0": 172,
+   "x1": 430,
+   "y1": 390,
+   "floor": "oak"
+  },
+  {
+   "name": "מטבח",
+   "size_label": "4.50 × 2.08 מ׳",
+   "x0": 444,
+   "y0": 172,
+   "x1": 580,
+   "y1": 390,
+   "floor": "tile_grey"
+  },
+  {
+   "name": "חדר רחצה",
+   "size_label": "2.49 × 2.46 מ׳",
+   "x0": 114,
+   "y0": 400,
+   "x1": 214,
+   "y1": 544,
+   "floor": "tile_light"
+  },
+  {
+   "name": "חדר מקלחת",
+   "size_label": "2.49 × 1.60 מ׳",
+   "x0": 228,
+   "y0": 404,
+   "x1": 340,
+   "y1": 544,
+   "floor": "tile_light"
+  },
+  {
+   "name": "מבואה",
+   "size_label": "",
+   "x0": 344,
+   "y0": 392,
+   "x1": 600,
+   "y1": 568,
+   "floor": "oak"
+  },
+  {
+   "name": "חדר שינה 2",
+   "size_label": "3.66 × 2.59 מ׳",
+   "x0": 616,
+   "y0": 316,
+   "x1": 824,
+   "y1": 484,
+   "floor": "walnut"
+  },
+  {
+   "name": "סלון",
+   "size_label": "7.09 × 5.08 מ׳",
+   "x0": 136,
+   "y0": 570,
+   "x1": 556,
+   "y1": 856,
+   "floor": "walnut"
+  },
+  {
+   "name": "חדר שינה 3",
+   "size_label": "4.42 × 3.73 מ׳",
+   "x0": 610,
+   "y0": 584,
+   "x1": 824,
+   "y1": 856,
+   "floor": "oak"
+  },
+  {
+   "name": "חדר רחצה",
+   "size_label": "3.05 × 2.01 מ׳",
+   "x0": 830,
+   "y0": 660,
+   "x1": 936,
+   "y1": 856,
+   "floor": "tile_light"
+  }
+ ],
+ "opening_types": [],
+ "extra_windows": [
+  {
+   "x0": 190,
+   "y0": 162,
+   "x1": 250,
+   "y1": 162
+  },
+  {
+   "x0": 348,
+   "y0": 162,
+   "x1": 410,
+   "y1": 162
+  },
+  {
+   "x0": 450,
+   "y0": 162,
+   "x1": 510,
+   "y1": 162
+  },
+  {
+   "x0": 588,
+   "y0": 198,
+   "x1": 588,
+   "y1": 266
+  },
+  {
+   "x0": 658,
+   "y0": 300,
+   "x1": 718,
+   "y1": 300
+  },
+  {
+   "x0": 222,
+   "y0": 846,
+   "x1": 284,
+   "y1": 846
+  },
+  {
+   "x0": 364,
+   "y0": 850,
+   "x1": 386,
+   "y1": 882
+  },
+  {
+   "x0": 410,
+   "y0": 894,
+   "x1": 470,
+   "y1": 894
+  },
+  {
+   "x0": 480,
+   "y0": 882,
+   "x1": 514,
+   "y1": 848
+  },
+  {
+   "x0": 710,
+   "y0": 868,
+   "x1": 800,
+   "y1": 868
+  },
+  {
+   "x0": 844,
+   "y0": 868,
+   "x1": 934,
+   "y1": 868
+  }
+ ],
+ "furniture": [
+  {
+   "type": "bed_double",
+   "x": 300,
+   "y": 238,
+   "facing": "down",
+   "width": 1.6,
+   "length": 2.05
+  },
+  {
+   "type": "nightstand",
+   "x": 232,
+   "y": 192,
+   "facing": "down",
+   "width": 0.45,
+   "length": 0.4
+  },
+  {
+   "type": "nightstand",
+   "x": 368,
+   "y": 192,
+   "facing": "down",
+   "width": 0.45,
+   "length": 0.4
+  },
+  {
+   "type": "wardrobe",
+   "x": 140,
+   "y": 272,
+   "facing": "right",
+   "width": 3.0,
+   "length": 0.6
+  },
+  {
+   "type": "rug",
+   "x": 300,
+   "y": 264,
+   "facing": "down",
+   "width": 2.4,
+   "length": 1.7
+  },
+  {
+   "type": "kitchen_counter",
+   "x": 464,
+   "y": 282,
+   "facing": "right",
+   "width": 3.1,
+   "length": 0.6
+  },
+  {
+   "type": "hob",
+   "x": 464,
+   "y": 240,
+   "facing": "right",
+   "width": 0.6,
+   "length": 0.5
+  },
+  {
+   "type": "kitchen_counter",
+   "x": 530,
+   "y": 190,
+   "facing": "down",
+   "width": 1.3,
+   "length": 0.6
+  },
+  {
+   "type": "fridge",
+   "x": 560,
+   "y": 372,
+   "facing": "up",
+   "width": 0.6,
+   "length": 0.64
+  },
+  {
+   "type": "bathtub",
+   "x": 164,
+   "y": 524,
+   "facing": "up",
+   "width": 1.6,
+   "length": 0.72
+  },
+  {
+   "type": "toilet",
+   "x": 132,
+   "y": 476,
+   "facing": "right",
+   "width": 0.42,
+   "length": 0.6
+  },
+  {
+   "type": "sink",
+   "x": 132,
+   "y": 428,
+   "facing": "right",
+   "width": 0.55,
+   "length": 0.42
+  },
+  {
+   "type": "shower",
+   "x": 250,
+   "y": 426,
+   "facing": "down",
+   "width": 0.75,
+   "length": 0.75
+  },
+  {
+   "type": "shower",
+   "x": 256,
+   "y": 492,
+   "facing": "down",
+   "width": 0.75,
+   "length": 0.75
+  },
+  {
+   "type": "toilet",
+   "x": 316,
+   "y": 524,
+   "facing": "up",
+   "width": 0.42,
+   "length": 0.6
+  },
+  {
+   "type": "sink",
+   "x": 304,
+   "y": 420,
+   "facing": "down",
+   "width": 0.55,
+   "length": 0.42
+  },
+  {
+   "type": "bathtub",
+   "x": 890,
+   "y": 842,
+   "facing": "up",
+   "width": 1.55,
+   "length": 0.72
+  },
+  {
+   "type": "shower",
+   "x": 908,
+   "y": 692,
+   "facing": "down",
+   "width": 0.8,
+   "length": 0.8
+  },
+  {
+   "type": "toilet",
+   "x": 910,
+   "y": 760,
+   "facing": "left",
+   "width": 0.42,
+   "length": 0.6
+  },
+  {
+   "type": "sink",
+   "x": 910,
+   "y": 804,
+   "facing": "left",
+   "width": 0.55,
+   "length": 0.42
+  },
+  {
+   "type": "bed_double",
+   "x": 756,
+   "y": 404,
+   "facing": "left",
+   "width": 1.4,
+   "length": 2.05
+  },
+  {
+   "type": "nightstand",
+   "x": 804,
+   "y": 360,
+   "facing": "left",
+   "width": 0.45,
+   "length": 0.4
+  },
+  {
+   "type": "rug",
+   "x": 680,
+   "y": 404,
+   "facing": "down",
+   "width": 1.6,
+   "length": 1.2
+  },
+  {
+   "type": "bed_double",
+   "x": 756,
+   "y": 724,
+   "facing": "left",
+   "width": 1.6,
+   "length": 2.05
+  },
+  {
+   "type": "nightstand",
+   "x": 804,
+   "y": 664,
+   "facing": "left",
+   "width": 0.45,
+   "length": 0.4
+  },
+  {
+   "type": "nightstand",
+   "x": 804,
+   "y": 784,
+   "facing": "left",
+   "width": 0.45,
+   "length": 0.4
+  },
+  {
+   "type": "wardrobe",
+   "x": 626,
+   "y": 700,
+   "facing": "right",
+   "width": 2.6,
+   "length": 0.6
+  },
+  {
+   "type": "rug",
+   "x": 260,
+   "y": 712,
+   "facing": "down",
+   "width": 2.8,
+   "length": 2.0
+  },
+  {
+   "type": "sofa",
+   "x": 168,
+   "y": 712,
+   "facing": "right",
+   "width": 2.4,
+   "length": 0.92
+  },
+  {
+   "type": "coffee_table",
+   "x": 256,
+   "y": 712,
+   "facing": "down",
+   "width": 1.1,
+   "length": 0.6
+  },
+  {
+   "type": "armchair",
+   "x": 260,
+   "y": 624,
+   "facing": "down",
+   "width": 0.95,
+   "length": 0.92
+  },
+  {
+   "type": "tv_unit",
+   "x": 542,
+   "y": 720,
+   "facing": "left",
+   "width": 1.8,
+   "length": 0.4
+  },
+  {
+   "type": "dining_table",
+   "x": 430,
+   "y": 636,
+   "facing": "down",
+   "width": 1.6,
+   "length": 0.9
+  },
+  {
+   "type": "plant",
+   "x": 392,
+   "y": 864,
+   "facing": "down",
+   "width": 0.68,
+   "length": 0.68
+  },
+  {
+   "type": "plant",
+   "x": 184,
+   "y": 820,
+   "facing": "down",
+   "width": 0.68,
+   "length": 0.68
+  },
+  {
+   "type": "plant",
+   "x": 580,
+   "y": 460,
+   "facing": "down",
+   "width": 0.6,
+   "length": 0.6
+  },
+  {
+   "type": "rug",
+   "x": 724,
+   "y": 536,
+   "facing": "down",
+   "width": 1.4,
+   "length": 0.8
+  }
+ ],
+ "walk_start": {
+  "x": 732,
+  "y": 534,
+  "facing": "left"
+ }
+}

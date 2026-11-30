@@ -1,0 +1,38 @@
+# Render Blueprint for the floorplan3d site. Render reads blueprints from the repo root:
+# copy this file there, or create the Web Service by hand with Root Directory "floorplan3d".
+services:
+  - type: web
+    name: floorplan3d
+    runtime: node
+    rootDir: floorplan3d
+    plan: starter # a persistent disk needs a paid instance
+    buildCommand: corepack enable && pnpm install --frozen-lockfile
+    startCommand: pnpm start
+    healthCheckPath: /healthz
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: PUBLIC_URL
+        sync: false
+      - key: PRICE_LABEL
+        value: 29 ₪
+      - key: CONTACT_EMAIL
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: PAYMENT_PROVIDER
+        value: lemonsqueezy
+      - key: LEMONSQUEEZY_API_KEY
+        sync: false
+      - key: LEMONSQUEEZY_STORE_ID
+        sync: false
+      - key: LEMONSQUEEZY_VARIANT_ID
+        sync: false
+      - key: LEMONSQUEEZY_WEBHOOK_SECRET
+        sync: false

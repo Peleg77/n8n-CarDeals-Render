@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>שרטוט לתלת-ממד</title>
+<meta name="description" content="מעלים צילום של שרטוט הדירה ומקבלים מודל תלת-ממדי שאפשר להסתובב בו, לראות מלמעלה ולהלך בתוכו.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="top band">
+  <a class="brand" href="/">שרטוט<span>3D</span></a>
+  <nav><a href="#how">איך זה עובד</a><a href="#faq">שאלות</a><a class="cta-link" href="#order">הזמנה</a></nav>
+</header>
+
+<main>
+  <section class="hero band">
+    <div class="hero-text">
+      <h1>השרטוט של הדירה, בתלת-ממד שאפשר להיכנס אליו</h1>
+      <p class="lead">מעלים צילום של תוכנית הדירה ותוך כמה דקות מקבלים מודל תלת-ממדי: קירות, חלונות, רצפות ורהיטים. אפשר להסתובב סביבו, לראות מלמעלה, ללכת בתוכו ולבדוק איך השמש נכנסת בכל שעה.</p>
+      <ul class="facts">
+        <li><b id="price">29 ₪</b><span>תשלום חד-פעמי</span></li>
+        <li><b>2–4 דק׳</b><span>זמן בנייה טיפוסי</span></li>
+        <li><b>קובץ אחד</b><span>נפתח בכל דפדפן</span></li>
+      </ul>
+      <a class="btn" href="#order">להעלאת שרטוט</a>
+    </div>
+    <figure class="demo">
+      <iframe src="/example" title="דוגמה חיה: דירה שנבנתה משרטוט" loading="lazy"></iframe>
+      <figcaption>דוגמה חיה. גררו כדי לסובב, ונסו את מצב ההליכה. <a href="/example" target="_blank" rel="noopener">פתיחה במסך מלא</a></figcaption>
+    </figure>
+  </section>
+
+  <section class="how band" id="how">
+    <h2>שלושה צעדים</h2>
+    <ol class="steps">
+      <li><b>מעלים</b><p>צילום או סריקה של השרטוט: תוכנית של מתווך, קבלן או אדריכל. JPG, PNG או WEBP.</p></li>
+      <li><b>משלמים</b><p>תשלום מאובטח אצל ספק הסליקה. אנחנו לא רואים ולא שומרים פרטי כרטיס.</p></li>
+      <li><b>מקבלים</b><p>קישור פרטי למודל וקובץ להורדה ששומרים, שולחים לבן הזוג או למעצבת.</p></li>
+    </ol>
+  </section>
+
+  <section class="order band" id="order">
+    <div class="order-copy">
+      <h2>העלאת שרטוט</h2>
+      <p>הכי טוב עובד שרטוט ישר וברור, שבו הקירות מסומנים בקו עבה ויש מידות של לפחות חדר אחד. צילום בטלפון זה בסדר, כל עוד השרטוט מצולם מלמעלה ולא באלכסון.</p>
+      <p class="muted">אם המערכת קובעת שהתמונה אינה שרטוט, תקבלו הודעה ואפשר לפנות אלינו להחזר.</p>
+    </div>
+    <form id="form" class="card" novalidate>
+      <label class="drop" id="drop" for="plan">
+        <input id="plan" name="plan" type="file" accept="image/jpeg,image/png,image/webp" required>
+        <img id="preview" alt="" hidden>
+        <span id="dropText"><b>בחירת קובץ</b> או גרירה לכאן<br><small>עד 15MB</small></span>
+      </label>
+      <label class="check" for="agree"><input id="agree" type="checkbox" required> אני מאשר/ת שיש לי זכות להשתמש בשרטוט ושהוא יעובד אוטומטית, כולל בבינה מלאכותית</label>
+      <p class="error" id="error" role="alert" hidden></p>
+      <button class="btn" id="submit" type="submit">להמשך לתשלום</button>
+    </form>
+  </section>
+
+  <section class="faq band" id="faq">
+    <h2>שאלות נפוצות</h2>
+    <div class="qa">
+      <details open><summary>מה בדיוק מקבלים?</summary><p>דף אינטרנט אחד עם מודל תלת-ממדי של הדירה: תצוגת בית בובות, מבט מלמעלה, הליכה בגובה העיניים, סיור אוטומטי בין החדרים ושמש שזזה לפי שעה. אפשר לפתוח אותו מהקישור או להוריד כקובץ.</p></details>
+      <details><summary>כמה זה מדויק?</summary><p>הקירות והפתחים נלקחים ישירות מהשרטוט, כך שהצורה נאמנה לו. קנה המידה מחושב מהמידות הכתובות ולכן מקורב. הרהיטים הם הצעה למיקום, לא מדידה. זה כלי להמחשה, לא תחליף למדידה של איש מקצוע.</p></details>
+      <details><summary>אילו שרטוטים עובדים?</summary><p>תוכניות דירה ובית בקומה אחת עם קירות מסומנים בבירור. סקיצות ביד עובדות פחות טוב. קובצי PDF עדיין לא נתמכים, אבל אפשר לצלם מסך של העמוד ולהעלות.</p></details>
+      <details><summary>מה קורה עם השרטוט שלי?</summary><p>השרטוט נשמר אצלנו כדי לבנות את המודל ולתת תמיכה, ונשלח לעיבוד אצל ספק הבינה המלאכותית שלנו. הקישור למודל הוא אקראי ולא מופיע במנועי חיפוש.</p></details>
+      <details><summary>ואם התוצאה לא טובה?</summary><p>כתבו לנו עם מספר ההזמנה. אם המודל לא שימושי, נחזיר את הכסף.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <span>שרטוט3D</span>
+  <span id="contact"></span>
+</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+fetch('/api/config').then(r => r.json()).then(c => {
+  if (c.price) { $('price').textContent = c.price; $('submit').textContent = `לתשלום ${c.price}`; }
+  if (c.contactEmail) { const a = document.createElement('a'); a.href = 'mailto:' + c.contactEmail; a.textContent = c.contactEmail; $('contact').append('יצירת קשר: ', a); }
+}).catch(() => {});
+
+const input = $('plan'), drop = $('drop');
+function showFile(f) {
+  if (!f) return;
+  $('preview').src = URL.createObjectURL(f); $('preview').hidden = false;
+  $('dropText').innerHTML = ''; const b = document.createElement('b'); b.textContent = f.name; $('dropText').append(b, document.createElement('br'), Object.assign(document.createElement('small'), { textContent: 'לחצו להחלפה' }));
+}
+input.addEventListener('change', () => { $('error').hidden = true; showFile(input.files[0]); });
+$('agree').addEventListener('change', () => { $('error').hidden = true; });
+for (const ev of ['dragenter', 'dragover']) drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); });
+for (const ev of ['dragleave', 'drop']) drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); });
+drop.addEventListener('drop', e => { const f = e.dataTransfer.files[0]; if (!f) return; const dt = new DataTransfer(); dt.items.add(f); input.files = dt.files; showFile(f); });
+
+function fail(msg) { $('error').textContent = msg; $('error').hidden = false; $('submit').disabled = false; $('submit').classList.remove('busy'); }
+$('form').addEventListener('submit', async e => {
+  e.preventDefault(); $('error').hidden = true;
+  const f = input.files[0];
+  if (!f) return fail('בחרו תמונה של השרטוט.');
+  if (f.size > 15 * 1024 * 1024) return fail('הקובץ גדול מ-15MB.');
+  if (!$('agree').checked) return fail('צריך לאשר את התנאים כדי להמשיך.');
+  $('submit').disabled = true; $('submit').classList.add('busy');
+  const fd = new FormData(); fd.append('plan', f);
+  try {
+    const r = await fetch('/api/orders', { method: 'POST', body: fd });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.checkoutUrl) return fail(j.error || 'משהו השתבש. נסו שוב.');
+    location.href = j.checkoutUrl;
+  } catch { fail('אין חיבור לשרת. בדקו את החיבור ונסו שוב.'); }
+});
+}
+</script>
+</body>
+</html>
